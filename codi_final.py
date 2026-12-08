@@ -12,7 +12,13 @@ catalogs = {
 mission,author=catalogs[input("Cataleg (1 TESS, 2 Kepler, 3 K2): ")]
 target=input("Nom de l'objecte: ")
 
-search=lk.search_lightcurve(target, mission=mission, author=author)
+search=lk.search_lightcurve(
+    307210830,
+    mission="TESS",
+    author="SPOC",
+    exptime=120
+)
+print(search)
 
 if len(search)==0:
     raise SystemExit("No s'han trobat dades.")
