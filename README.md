@@ -1,2 +1,2 @@
 # generador_grafiques_LombScargle
-et permet buscar cossos en bases de dades com TESS i exgtreur'n un grafic esitl Lomb Scargle.
+Et permet buscar cossos en bases de dades com TESS i extreure'n un gràfic estil Lomb Scargle.
